@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bizmax Modern Landing Page</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+            background: #f4f7ff;
+            color: #111;
+        }
+
+        .navbar {
+            background: white;
+            padding: 18px 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar-brand {
+            font-size: 32px;
+            font-weight: 800;
+            color: #2563eb !important;
+        }
+
+        .nav-link {
+            margin-left: 20px;
+            font-weight: 500;
+            color: #111 !important;
+        }
+
+        .nav-link:hover {
+            color: #2563eb !important;
+        }
+
+        .hero {
+            padding: 180px 0 120px;
+            background: linear-gradient(to right, #eef2ff, #ffffff);
+        }
+
+        .hero-tag {
+            color: #2563eb;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-size: 72px;
+            font-weight: 800;
+            line-height: 1.1;
+            margin: 20px 0;
+        }
+
+        .hero p {
+            color: #666;
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 35px;
+        }
+
+        .hero .btn-primary {
+            padding: 15px 35px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+
+        .hero-img {
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .section-title {
+            margin-bottom: 60px;
+        }
+
+        .section-title h5 {
+            color: #2563eb;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .section-title h1 {
+            font-size: 50px;
+            font-weight: 800;
+            margin-top: 10px;
+        }
+
+        .clients {
+            padding: 70px 0;
+            background: white;
+        }
+
+        .clients img {
+            width: 120px;
+            opacity: 0.7;
+            transition: 0.4s;
+        }
+
+        .clients img:hover {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        .services {
+            padding: 120px 0;
+        }
+
+        .service-card {
+            background: white;
+            padding: 50px 35px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+            transition: 0.4s;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-12px);
+        }
+
+        .service-card i {
+            width: 90px;
+            height: 90px;
+            line-height: 90px;
+            border-radius: 50%;
+            background: #eef2ff;
+            color: #2563eb;
+            font-size: 35px;
+            margin-bottom: 25px;
+        }
+
+        .about {
+            padding: 120px 0;
+            background: white;
+        }
+
+        .about-img {
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .about h1 {
+            font-size: 55px;
+            font-weight: 800;
+            margin: 20px 0;
+        }
+
+        .about p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .about li {
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .features {
+            padding: 120px 0;
+        }
+
+        .feature-box {
+            background: white;
+            border-radius: 25px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+            transition: 0.4s;
+            height: 100%;
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-box i {
+            font-size: 40px;
+            color: #2563eb;
+            margin-bottom: 20px;
+        }
+
+        .counter {
+            padding: 100px 0;
+            background: linear-gradient(to right, #2563eb, #4f46e5);
+            color: white;
+        }
+
+        .counter h1 {
+            font-size: 60px;
+            font-weight: 800;
+        }
+
+        .portfolio {
+            padding: 120px 0;
+            background: white;
+        }
+
+        .portfolio img {
+            border-radius: 20px;
+            transition: 0.4s;
+            width: 100%;
+        }
+
+        .portfolio img:hover {
+            transform: scale(1.04);
+        }
+
+        .team {
+            padding: 120px 0;
+        }
+
+        .team-card {
+            background: white;
+            border-radius: 25px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+            transition: 0.4s;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .team-card img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .testimonial {
+            padding: 120px 0;
+            background: white;
+        }
+
+        .testimonial-box {
+            background: #f4f7ff;
+            padding: 60px;
+            border-radius: 25px;
+            text-align: center;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .testimonial-box p {
+            font-size: 22px;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .contact {
+            padding: 120px 0;
+        }
+
+        .contact h1 {
+            font-size: 55px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .form-control {
+            padding: 18px;
+            border-radius: 12px;
+            border: none;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        textarea {
+            resize: none;
+        }
+
+        footer {
+            background: #0f172a;
+            color: white;
+            padding: 90px 0;
+        }
+
+        footer h2,
+        footer h4 {
+            margin-bottom: 20px;
+        }
+
+        footer p,
+        footer li {
+            color: #cbd5e1;
+        }
+
+        footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        footer li {
+            margin-bottom: 10px;
+        }
+
+        footer i {
+            font-size: 22px;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+
+        @media(max-width:991px) {
+
+            .hero {
+                text-align: center;
+            }
+
+            .hero h1 {
+                font-size: 46px;
+            }
+
+            .hero-img {
+                margin-top: 40px;
+            }
+
+            .about {
+                text-align: center;
+            }
+
+            .about-img {
+                margin-bottom: 40px;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">BIZMAX</a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+
+                <button class="btn btn-primary ms-4 px-4">
+                    Get Started
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <span class="hero-tag">BEST BUSINESS SOLUTION</span>
+
+                    <h1>
+                        Build Your Business With Smart Solutions
+                    </h1>
+
+                    <p>
+                        We provide modern workflow management and digital consulting solutions for companies worldwide.
+                    </p>
+
+                    <button class="btn btn-primary btn-lg">
+                        Explore More
+                    </button>
+                </div>
+
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+                        class="img-fluid hero-img">
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="clients">
+        <div class="container">
+            <div class="row text-center align-items-center g-4">
+                <div class="col"><img src="https://dummyimage.com/120x60/ddd/000.png&text=CLIENT"></div>
+                <div class="col"><img src="https://dummyimage.com/120x60/ddd/000.png&text=CLIENT"></div>
+                <div class="col"><img src="https://dummyimage.com/120x60/ddd/000.png&text=CLIENT"></div>
+                <div class="col"><img src="https://dummyimage.com/120x60/ddd/000.png&text=CLIENT"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+
+            <div class="section-title text-center">
+                <h5>OUR SERVICES</h5>
+                <h1>What We Provide</h1>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+                    <div class="service-card">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h3>Business Consulting</h3>
+                        <p>Professional strategies for business growth and digital success.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="service-card">
+                        <i class="fa-solid fa-wallet"></i>
+                        <h3>Financial Planning</h3>
+                        <p>Smart financial management solutions for modern companies.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="service-card">
+                        <i class="fa-solid fa-bullhorn"></i>
+                        <h3>Marketing Strategy</h3>
+                        <p>Improve your brand using powerful digital marketing.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="about">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1200&auto=format&fit=crop"
+                        class="img-fluid about-img">
+                </div>
+
+                <div class="col-lg-6">
+                    <h5>ABOUT COMPANY</h5>
+                    <h1>We Create Better Business Experiences</h1>
+                    <p>
+                        We help startups and enterprises improve workflow systems and productivity.
+                    </p>
+
+                    <ul>
+                        <li>Professional Team Members</li>
+                        <li>Modern Technology Solutions</li>
+                        <li>24/7 Customer Support</li>
+                    </ul>
+
+                    <button class="btn btn-primary mt-3 px-4">
+                        Read More
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="counter">
+        <div class="container">
+            <div class="row text-center">
+
+                <div class="col-md-3">
+                    <h1 id="clientsCount">500+</h1>
+                    <p>Happy Clients</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h1 id="projectsCount">120+</h1>
+                    <p>Projects</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h1 id="teamCount">50+</h1>
+                    <p>Experts</p>
+                </div>
+
+                <div class="col-md-3">
+                    <h1 id="awardsCount">25+</h1>
+                    <p>Awards</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio">
+        <div class="container">
+
+            <div class="section-title text-center">
+                <h5>OUR WORK</h5>
+                <h1>Latest Portfolio</h1>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <img src="https://picsum.photos/500/350?1" class="img-fluid">
+                </div>
+                <div class="col-lg-4">
+                    <img src="https://picsum.photos/500/350?2" class="img-fluid">
+                </div>
+                <div class="col-lg-4">
+                    <img src="https://picsum.photos/500/350?3" class="img-fluid">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="container">
+
+            <div class="section-title text-center">
+                <h5>OUR TEAM</h5>
+                <h1>Meet Our Experts</h1>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4">
+                    <div class="team-card">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg">
+                        <h3>John Smith</h3>
+                        <p>CEO & Founder</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="team-card">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg">
+                        <h3>Emma Watson</h3>
+                        <p>Marketing Head</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="team-card">
+                        <img src="https://randomuser.me/api/portraits/men/12.jpg">
+                        <h3>David Lee</h3>
+                        <p>Project Manager</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial">
+        <div class="container text-center">
+
+            <div class="section-title">
+                <h5>TESTIMONIAL</h5>
+                <h1>What Clients Say</h1>
+            </div>
+
+            <div class="testimonial-box">
+                <p>
+                    “Amazing workflow solutions and excellent customer support. Highly recommended for businesses.”
+                </p>
+                <h4>Michael Jordan</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+                    <h1>Contact Us</h1>
+                    <p>
+                        Reach out for modern business consulting and workflow solutions.
+                    </p>
+                </div>
+
+                <div class="col-lg-6">
+
+                    <form>
+                        <input type="text" class="form-control mb-3" placeholder="Your Name">
+                        <input type="email" class="form-control mb-3" placeholder="Your Email">
+                        <textarea rows="5" class="form-control mb-3" placeholder="Message"></textarea>
+
+                        <button class="btn btn-primary px-4">
+                            Send Message
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+
+                <div class="col-lg-4">
+                    <h2>BIZMAX</h2>
+                    <p>
+                        Professional business consulting and workflow management solutions.
+                    </p>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Services</li>
+                        <li>Contact</li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4">
+                    <h4>Follow Us</h4>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+
+            if (window.scrollY > 50) {
+                navbar.style.padding = '12px 0';
+            }
+            else {
+                navbar.style.padding = '18px 0';
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>
